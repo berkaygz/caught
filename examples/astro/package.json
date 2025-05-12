@@ -22,7 +22,7 @@
 		"@types/react": "^18.3.9",
 		"@types/react-dom": "^18.3.0",
 		"astro": "^4.15.9",
-		"class-variance-authority": "^0.7.0",
+		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
 		"mathjs": "^13.1.1",
 		"react": "^18.3.1",
